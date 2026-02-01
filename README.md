@@ -24,12 +24,14 @@ This repository contains my MSc thesis code for:
   - Hybrid forecasting (ARIMA + residual-LSTM)
   - anomaly detection (MAD on TEST residuals) for ARIMA/LSTM/Hybrid
 
-- `HomeC.csv`  
-  Dataset file (minute-level smart home energy + weather).  
-  **Keep this in the same folder** as the scripts (or update the `csv_path` inside the code).
+- `HomeC.csv`
+   
+  - Need to extract dataset from .rar File.
+  - Dataset file (minute-level smart home energy + weather).  
+  - **Keep this in the same folder** as the scripts (or update the `csv_path` inside the code).
 
 - `requirements.txt`  
-  Dependencies (used for local runs, and can also be used in Colab)
+  - Dependencies (used for local runs, and can also be used in Colab)
 
 ---
 
